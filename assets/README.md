@@ -1,0 +1,1 @@
+No binary assets are required. Typography uses Google Fonts at runtime (Bricolage Grotesque for display headings and DM Sans for body text). For fully offline font availability, bundle licensed font files and configure them in pubspec.yaml.
